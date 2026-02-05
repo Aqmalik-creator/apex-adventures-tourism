@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery | Apex Adventures</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/logo.png">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+               <a href="index.html" class="logo">
+    <img src="assets/logo.png" alt="Apex Adventures Logo" class="logo-img">
+    <span class="logo-text">Apex<span>Adventures</span></span>
+</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Tour Packages</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gallery Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Photo Gallery</h1>
+            <p class="page-subtitle">Capturing moments from our adventures across Pakistan</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="northern">Northern Areas</button>
+                <button class="filter-btn" data-filter="cultural">Cultural Sites</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+                <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Image 1 -->
+                <div class="gallery-item" data-category="northern">
+                    <div class="gallery-image">
+                        <img src="assets/hunza-valley.jpg" alt="Hunza Valley">
+                        <div class="gallery-overlay">
+                            <h3>Hunza Valley</h3>
+                            <p>Majestic mountains and traditional villages</p>
+                            <button class="view-btn" data-image="hunza-valley.jpg" data-title="Hunza Valley" data-desc="Known as Heaven on Earth, Hunza offers breathtaking views of Rakaposhi and Ultar peaks.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 2 -->
+                <div class="gallery-item" data-category="northern">
+                    <div class="gallery-image">
+                        <img src="assets/fairy-meadows.jpg" alt="Fairy Meadows">
+                        <div class="gallery-overlay">
+                            <h3>Fairy Meadows</h3>
+                            <p>Base camp of Nanga Parbat</p>
+                            <button class="view-btn" data-image="fairy-meadows.jpg" data-title="Fairy Meadows" data-desc="Grassy plateau offering spectacular views of Nanga Parbat, the world's 9th highest mountain.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 3 -->
+                <div class="gallery-item" data-category="adventure">
+                    <div class="gallery-image">
+                        <img src="assets/khunjerab-pass.jpg" alt="Khunjerab Pass">
+                        <div class="gallery-overlay">
+                            <h3>Khunjerab Pass</h3>
+                            <p>World's highest paved border crossing</p>
+                            <button class="view-btn" data-image="khunjerab-pass.jpg" data-title="Khunjerab Pass" data-desc="At 4,693 meters, this is the highest point on the Karakoram Highway connecting Pakistan and China.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                <!-- Image 5 -->
+                <div class="gallery-item" data-category="cultural">
+                    <div class="gallery-image">
+                        <img src="assets/mohenjo-daro.jpg" alt="Mohenjo-Daro">
+                        <div class="gallery-overlay">
+                            <h3>Mohenjo-Daro</h3>
+                            <p>Ancient Indus Valley Civilization</p>
+                            <button class="view-btn" data-image="mohenjo-daro.jpg" data-title="Mohenjo-Daro" data-desc="Archaeological site dating back to 2500 BCE, showcasing one of the world's earliest urban settlements.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 6 -->
+                <div class="gallery-item" data-category="northern">
+                    <div class="gallery-image">
+                        <img src="assets/lake-saif-ul-malook.jpg" alt="Lake Saif-ul-Malook">
+                        <div class="gallery-overlay">
+                            <h3>Saif-ul-Malook</h3>
+                            <p>Alpine lake in Kaghan Valley</p>
+                            <button class="view-btn" data-image="lake-saif-ul-malook.jpg" data-title="Lake Saif-ul-Malook" data-desc="Famous for its crystal clear water and surrounded by dramatic mountain peaks, with many local legends.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 7 -->
+                <div class="gallery-item" data-category="wildlife">
+                    <div class="gallery-image">
+                        <img src="assets/chitral.jpg" alt="Chitral Valley">
+                        <div class="gallery-overlay">
+                            <h3>Chitral Valley</h3>
+                            <p>Home to Kalash culture and wildlife</p>
+                            <button class="view-btn" data-image="chitral.jpg" data-title="Chitral Valley" data-desc="Known for its unique Kalash culture, stunning landscapes, and diverse wildlife including the Himalayan ibex.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 8 -->
+                <div class="gallery-item" data-category="adventure">
+                    <div class="gallery-image">
+                        <img src="assets/desert-safari.jpg" alt="Thar Desert Safari">
+                        <div class="gallery-overlay">
+                            <h3>Thar Desert</h3>
+                            <p>Camel safari in Sindh</p>
+                            <button class="view-btn" data-image="desert-safari.jpg" data-title="Thar Desert Safari" data-desc="Experience traditional camel rides, desert camps, and vibrant local culture in Pakistan's largest desert.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 9 -->
+                <div class="gallery-item" data-category="northern">
+                    <div class="gallery-image">
+                        <img src="assets/neelum-valley.jpg" alt="Neelum Valley">
+                        <div class="gallery-overlay">
+                            <h3>Neelum Valley</h3>
+                            <p>Paradise in Azad Kashmir</p>
+                            <button class="view-btn" data-image="neelum-valley.jpg" data-title="Neelum Valley" data-desc="Named after the Neelum River, this valley features lush forests, waterfalls, and traditional wooden houses.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 10 -->
+                <div class="gallery-item" data-category="adventure">
+                    <div class="gallery-image">
+                        <img src="assets/ansoo-lake.jpg" alt="Ansoo Lake">
+                        <div class="gallery-overlay">
+                            <h3>Ansoo Lake</h3>
+                            <p>Tear-shaped lake in Kaghan Valley</p>
+                            <button class="view-btn" data-image="ansoo-lake.jpg" data-title="Ansoo Lake" data-desc="Literally meaning 'Tear Drop Lake', this high-altitude lake is shaped like a human tear and offers challenging trekking routes.">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightbox">
+        <div class="lightbox-content">
+            <button class="close-lightbox">&times;</button>
+            <div class="lightbox-image">
+                <img src="" alt="" id="lightbox-img">
+            </div>
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-desc"></p>
+                <div class="lightbox-nav">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i> Previous</button>
+                    <span id="image-counter">1 of 10</span>
+                    <button class="next-btn">Next <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Apex<span>Adventures</span></a>
+                    <p>Your trusted partner for unforgettable Pakistani adventures.</p>
+                    <div class="newsletter">
+                        <h4>Adventure Newsletter</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit" class="btn btn-small">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Tour Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Islamabad, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-envelope"></i> info@apexadventures.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-6PM</li>
+                    </ul>
+                    <div class="footer-social">
+                        <h4>Follow Our Adventures</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Apex Adventures. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
